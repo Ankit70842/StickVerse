@@ -1,0 +1,12 @@
+node_modules/
+out/
+.cache/
+.hf/
+ref/
+scripts/
+.env*
+!.env.example
+*.log
+*.mp4
+CODEX_IMPLEMENTATION_PLAN.md
+AGENTS.md
