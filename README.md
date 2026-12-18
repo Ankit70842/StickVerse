@@ -1,6 +1,17 @@
 # StickVerse
 
+![Remotion](https://img.shields.io/badge/Remotion-4-0B84F3)
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=111827)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
+
 StickVerse is a Remotion and React workspace for short, vertical animated explainers. The current source registers three 9:16 pilot compositions; it is a collection of video experiments, not a packaged end-user application.
+
+### Visual language
+
+The pilot compositions use custom illustrated scene plates. These are source assets used by the video scenes, not screenshots of a rendered final video.
+
+<img src="public/assets/plate_relaxed.png.png" alt="Illustrated relaxed scene plate used by a StickVerse pilot" width="360">
+<img src="public/assets/plate_doorway.png.png" alt="Illustrated doorway scene plate used by a StickVerse pilot" width="360">
 
 ## Features
 
@@ -17,6 +28,14 @@ StickVerse is a Remotion and React workspace for short, vertical animated explai
 | Runtime and package scripts | Node.js, npm |
 
 Composition registration lives in `src/Root.tsx`; the three video compositions are in `src/Pilot.tsx`, `src/Pilot2.tsx`, and `src/Pilot3.tsx`. Their local image and audio assets are under `public/`.
+
+```mermaid
+flowchart LR
+    Components[React scene components] --> Composition[Registered Remotion composition]
+    Assets[Illustrations and audio in public/] --> Composition
+    Composition --> Studio[Remotion Studio preview]
+    Composition --> Render[Local MP4 render]
+```
 
 ## Prerequisites and setup
 
